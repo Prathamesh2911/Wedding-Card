@@ -1,4 +1,4 @@
-# Prajakta & Ganesh — Wedding Invitation 💍
+# Wedding Invitation 💍
 
 A beautiful and interactive digital wedding invitation for Prajakta & Ganesh.
 
