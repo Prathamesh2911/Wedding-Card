@@ -10,8 +10,6 @@ A beautiful and interactive digital wedding invitation for Prajakta & Ganesh.
 
 ## 🎥 Output Preview
 
-## 🎥 Output Preview
-
 [![Wedding Invitation Preview](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://github.com/user-attachments/assets/62445426-a009-481c-b9d9-105d4184656e)
 
 ## 🚀 How to Run Locally
